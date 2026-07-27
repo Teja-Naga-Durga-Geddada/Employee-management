@@ -1,0 +1,41 @@
+/* Global styles and CSS variables */
+
+:root {
+  --primary-color: #0d6efd;
+  --sidebar-width: 260px;
+  --navbar-height: 60px;
+  --transition-speed: 0.3s;
+  --bg-color: #f0f2f5;
+  --card-bg: #ffffff;
+  --text-color: #212529;
+  --text-muted: #6c757d;
+  --border-color: #dee2e6;
+  --sidebar-bg: #1a1d23;
+  --sidebar-text: #adb5bd;
+  --sidebar-active: #0d6efd;
+}
+
+body.dark-mode {
+  --bg-color: #121212;
+  --card-bg: #1e1e2e;
+  --text-color: #e9ecef;
+  --text-muted: #adb5bd;
+  --border-color: #343a40;
+  --sidebar-bg: #0d0d0d;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
